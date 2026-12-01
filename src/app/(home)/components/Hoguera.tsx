@@ -8,11 +8,11 @@ export default function Hoguera() {
   const inquisitionSteps = [
     {
       title: "La Denuncia",
-      text: "El cura Agustín de Tovar lo denunció formalmente por sospecha de herejía. Así inició el proceso inquisitorial en su contra, por sus escritos y sus dichos. El 10 de julio de 1676, se emitió la orden de prisión.",
+      text: "El cura Agustín de Tovar lo denunció por sospecha de herejía. Así inició el proceso inquisitorial en su contra, por sus escritos y sus dichos.",
     },
     {
       title: "Doce Años en la Oscuridad",
-      text: "Fue trasladado y exhibido con grilletes por Sáchica, Tunja y Santafé, hasta su entrega en las cárceles secretas de la Inquisición de Cartagena de Indias. Soportó más de una década de aislamiento, interrogatorios y tormentos del Tribunal Supremo, hasta cumplirse la sentencia.",
+      text: "Fue trasladado y exhibido con grilletes por Sáchica, Tunja y Santafé, hasta su entrega en las cárceles secretas de la Inquisición de Cartagena de Indias.",
     },
   ];
 
@@ -106,7 +106,9 @@ export default function Hoguera() {
                   </div>
 
                   <h4 className="font-serif text-xl md:text-2xl text-[#E5E0D8] group-hover/card:text-[#F4F1EA] mb-3 transition-colors duration-300">
-                    El único místico del Desierto de la Candelaria quemado vivo por hereje dogmatizante. No se retractó, porque todo lo escrito era dictado de Dios.
+                    El único místico del Desierto de la Candelaria quemado vivo
+                    por hereje dogmatizante. No se retractó, porque todo lo
+                    escrito era dictado de Dios.
                   </h4>
 
                   {/* Enlace Interactivo con Efecto Portal */}

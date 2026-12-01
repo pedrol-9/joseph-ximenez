@@ -58,7 +58,7 @@ export default function Retiro() {
     {
       title: "El Desierto de la Candelaria",
       subtitle: "33 Años · La edad del retiro",
-      text: "Como otros eremitas, llegó al desierto en busca del retiro y el silencio que conducen a la paz interior. Siguió el camino de la perfección espiritual, pasando una a una por las vías Purgativa, Iluminativa o Contemplativa, y Unitiva. Fue místico autodidacta y así mismo aprendió a deletrear.",
+      text: "Como otros eremitas, llegó al desierto en busca del retiro y el silencio que conducen a la paz interior. Siguió el camino de la perfección espiritual, pasando una a una por las vías Purgativa, Iluminativa o Contemplativa, y Unitiva. Fue místico autodidacta.",
     },
     {
       title: "Los 29 Cuadernos",
@@ -68,7 +68,7 @@ export default function Retiro() {
     {
       title: "Sospechoso de herejía",
       subtitle: "El ojo inquisitorial",
-      text: "Como buen cristiano se acercaba a los conventos vecinos para ir a misa, confesarse y comulgar. Cuando sintió que estaba en la vía Unitiva, dejó la confesión. Ya no necesitaba intermediarios. Era UNO con Dios. Esta certeza, nacida de su iluminación, hizo que en la iglesia lo extrañaran, creándose las dudas sobre su santidad.",
+      text: "Se acercaba a los conventos vecinos para ir a misa, confesarse y comulgar. Cuando sintió que estaba en la vía Unitiva, dejó la confesión. Ya no necesitaba intermediarios. Era UNO con Dios. Esta certeza, nacida de su iluminación, hizo que en la iglesia lo extrañaran, creándose las dudas sobre su santidad.",
     },
   ];
 

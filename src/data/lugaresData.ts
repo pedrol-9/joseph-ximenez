@@ -26,13 +26,16 @@ export const LUGARES_REFERENCIA: LugarReferencia[] = [
     id: "guaro",
     name: "Guaro, Sierra de Ronda",
     subtitle: "Pueblo natal en Málaga, España",
-    description: "Villa andaluza enclavada en las faldas de la Sierra de las Nieves (Málaga), donde Joseph Ximénez nació y pasó sus primeros años de juventud antes de emprender su viaje hacia el Nuevo Reino de Granada.",
-    imageUrl: "https://rp9jryczlxa748zk.public.blob.vercel-storage.com/lugares_referencia/1.guaro_1.webp",
+    description:
+      "Villa andaluza enclavada en las faldas de la Sierra de las Nieves (Málaga).",
+    imageUrl:
+      "https://rp9jryczlxa748zk.public.blob.vercel-storage.com/lugares_referencia/1.guaro_1.webp",
     credits: "Archivo Histórico / Fotografía documental",
     images: [
       {
         url: "https://rp9jryczlxa748zk.public.blob.vercel-storage.com/lugares_referencia/1.guaro_1.webp",
-        caption: "Arquitectura tradicional y calle escalonada del pueblo de Guaro",
+        caption:
+          "Arquitectura tradicional y calle escalonada del pueblo de Guaro",
         credits: "Archivo Personal | Patricia Enciso P.",
       },
       {
@@ -51,19 +54,22 @@ export const LUGARES_REFERENCIA: LugarReferencia[] = [
     id: "cadiz",
     name: "Cádiz",
     subtitle: "Puerto de partida y huida",
-    description: "Puerto marítimo de la Carrera de Indias. Fue el escenario de partida de Joseph rumbo a América.",
-    imageUrl: "https://rp9jryczlxa748zk.public.blob.vercel-storage.com/lugares_referencia/2.c%C3%A1diz_pintura.webp",
+    description: "Puerto marítimo de la Carrera de Indias en el siglo XVII.",
+    imageUrl:
+      "https://rp9jryczlxa748zk.public.blob.vercel-storage.com/lugares_referencia/2.c%C3%A1diz_pintura.webp",
     credits: "Pintura de época colonial / Archivo de Indias",
     images: [
       {
         url: "https://rp9jryczlxa748zk.public.blob.vercel-storage.com/lugares_referencia/2.c%C3%A1diz_pintura.webp",
         caption: "Vista panorámica de la Ciudad de Cádiz en el año 1647",
-        credits: "Museo de las Cortes de Cádiz. (c.a. 1647). Vista Arámburu [imagen]. Junta de Andalucía / Universidad de Sevilla (2022).",
+        credits:
+          "Museo de las Cortes de Cádiz. (c.a. 1647). Vista Arámburu [imagen]. Junta de Andalucía / Universidad de Sevilla (2022).",
       },
       {
         url: "https://rp9jryczlxa748zk.public.blob.vercel-storage.com/lugares_referencia/2.c%C3%A1diz-02.webp",
         caption: "Vista de Cádiz en el siglo XVIII.",
-        credits: "Biblioteca Virtual Miguel de Cervantes | Ilustraciones de viajeros españoles",
+        credits:
+          "Biblioteca Virtual Miguel de Cervantes | Ilustraciones de viajeros españoles",
       },
     ],
   },
@@ -71,7 +77,7 @@ export const LUGARES_REFERENCIA: LugarReferencia[] = [
     id: "santamarta",
     name: "Santa Marta",
     subtitle: "Desembarco en el Nuevo Mundo",
-    description: "Puerto de arribo en la costa caribeña neogranadina, primer contacto de Joseph con la geografía americana antes de remontar las corrientes hacia el interior del continente.",
+    description: "Puerto de arribo en la costa caribeña neogranadina.",
     imageUrl: "",
     credits: "Colección Banco de la República - Biblioteca virtual",
     images: [
@@ -90,24 +96,28 @@ export const LUGARES_REFERENCIA: LugarReferencia[] = [
   {
     id: "magdalena",
     name: "Río Grande de la Magdalena",
-    subtitle: "Navegación fluvial en el trayecto de Honda",
-    description: "Arteria fluvial primordial de la Nueva Granada. La navegación en champanes río arriba hacia el puerto de Honda constituía un viaje de semanas de introspección ante la inmensidad selvática.",
-    imageUrl: "https://rp9jryczlxa748zk.public.blob.vercel-storage.com/lugares_referencia/3.Rio_Magdalena_Honda.webp",
+    subtitle: "Navegación fluvial hacia Honda",
+    description:
+      "Principal arteria fluvial de la Nueva Granada. La navegación en champanes río arriba hacia el puerto de Honda constituía un viaje de semanas en medio de la inmensidad selvática.",
+    imageUrl:
+      "https://rp9jryczlxa748zk.public.blob.vercel-storage.com/lugares_referencia/3.Rio_Magdalena_Honda.webp",
     credits: "Archivo Personal | Patricia Enciso P.",
     images: [
       {
         url: "https://rp9jryczlxa748zk.public.blob.vercel-storage.com/lugares_referencia/4.Rio_Magdalena_Honda.webp",
-        caption: "El Río Grande de la Magdalena en la ruta fluvial hacia el interior del reino",
+        caption: "Río Grande de la Magdalena",
         credits: "Archivo Personal | Patricia Enciso P.",
       },
       {
         url: "https://rp9jryczlxa748zk.public.blob.vercel-storage.com/lugares_referencia/4.Rio_Magdalena_Honda_3.webp",
-        caption: "El Río Grande de la Magdalena en la ruta fluvial hacia el interior del reino",
+        caption:
+          "El Río Grande de la Magdalena en la ruta fluvial hacia el interior del reino",
         credits: "Yilmar Javier Amaya P. | Las 2 Orillas",
       },
       {
         url: "https://rp9jryczlxa748zk.public.blob.vercel-storage.com/lugares_referencia/4.honda-puente-de-hierro.webp",
-        caption: "Puente de hierro sobre el río Gualí en Honda - José María Gutiérrez de Alba | 1822 - 1897",
+        caption:
+          "Puente de hierro sobre el río Gualí en Honda - José María Gutiérrez de Alba | 1822 - 1897",
         credits: "Colección Banco de la República - Biblioteca virtual",
         externalSource: {
           label: "Impresiones de un viaje a América",
@@ -115,15 +125,15 @@ export const LUGARES_REFERENCIA: LugarReferencia[] = [
           siteName: "BanRep Cultural",
         },
       },
-
     ],
   },
   {
     id: "mariquita",
     name: "Mariquita",
-    subtitle: "Primeras rozas de maíz y trabajo en las Indias",
-    description: "Villa colonial donde Joseph se asentó temporalmente para dedicarse al laboreo agrícola y las rozas de maíz, experimentando la dureza del trabajo en el trópico antes de su vocación solitaria.",
-    imageUrl: "https://rp9jryczlxa748zk.public.blob.vercel-storage.com/lugares_referencia/5.mariquita.webp",
+    subtitle: "Primer trabajo en las Indias",
+    description: "Importante región de desarrollo económico en el siglo XVII.",
+    imageUrl:
+      "https://rp9jryczlxa748zk.public.blob.vercel-storage.com/lugares_referencia/5.mariquita.webp",
     credits: "Ilustración y fotografía histórica",
     images: [
       {
@@ -133,7 +143,8 @@ export const LUGARES_REFERENCIA: LugarReferencia[] = [
       },
       {
         url: "https://rp9jryczlxa748zk.public.blob.vercel-storage.com/lugares_referencia/5.mariquita-plaza-SE.webp",
-        caption: "Vista de la parte S.E. de la plaza de Mariquita - José María Gutiérrez de Alba 1874",
+        caption:
+          "Vista de la parte S.E. de la plaza de Mariquita - José María Gutiérrez de Alba 1874",
         credits: "Colección Banco de la República - Biblioteca virtual",
         externalSource: {
           label: "Impresiones de un viaje a América",
@@ -143,7 +154,8 @@ export const LUGARES_REFERENCIA: LugarReferencia[] = [
       },
       {
         url: "https://rp9jryczlxa748zk.public.blob.vercel-storage.com/lugares_referencia/5.Mariquita-Mina-de-Bocaneme.webp",
-        caption: "Martillos y aparatos de decantación de la Mina de Bocaneme - José María Gutiérrez de Alba 1874",
+        caption:
+          "Martillos y aparatos de decantación de la Mina de Bocaneme - José María Gutiérrez de Alba 1874",
         credits: "Colección Banco de la República - Biblioteca virtual",
         externalSource: {
           label: "Impresiones de un viaje a América",
@@ -156,29 +168,33 @@ export const LUGARES_REFERENCIA: LugarReferencia[] = [
   {
     id: "garzon",
     name: "Garzón y Timaná",
-    subtitle: "Matrimonio, vida laboral y primer monte",
-    description: "Tierras del Alto Magdalena donde Joseph contrajo matrimonio, vivió en familia y trabajó como mercader.",
+    subtitle: "Vida familiar",
+    description: "Tierras del Alto Magdalena.",
     imageUrl: "",
     credits: "Archivo Histórico Regional",
     images: [
       {
         url: "https://rp9jryczlxa748zk.public.blob.vercel-storage.com/lugares_referencia/6.-Timana-Martin-Horts.webp",
-        caption: "Timaná - Fotografía tomada por el profesor alemán Martín Horts, en su viaje de Bogotá a San Agustin (1934 - 1942)",
+        caption:
+          "Timaná - Fotografía del profesor alemán Martín Horts, en su viaje de Bogotá a San Agustin (1934 - 1942)",
         credits: "Museo Etnológico de Dresde Alemania",
       },
       {
         url: "https://rp9jryczlxa748zk.public.blob.vercel-storage.com/lugares_referencia/6.-Timana-Martin-Horts-2.webp",
-        caption: "Timaná - Fotografía tomada por el profesor alemán Martín Horts, en su viaje de Bogotá a San Agustin (1934 - 1942)",
+        caption:
+          "Timaná - Fotografía del profesor alemán Martín Horts, en su viaje de Bogotá a San Agustin (1934 - 1942)",
         credits: "Museo Etnológico de Dresde Alemania",
       },
       {
         url: "https://rp9jryczlxa748zk.public.blob.vercel-storage.com/lugares_referencia/6.-garzon-martin-horts-2.webp",
-        caption: "Garzón - Fotografía tomada por el profesor alemán Martín Horts, en su viaje de Bogotá a San Agustin (1934 - 1942)",
+        caption:
+          "Garzón - Fotografía del profesor alemán Martín Horts, en su viaje de Bogotá a San Agustin (1934 - 1942)",
         credits: "Museo Etnológico de Dresde Alemania",
       },
       {
         url: "https://rp9jryczlxa748zk.public.blob.vercel-storage.com/lugares_referencia/6.-garzon-martin-horts.webp",
-        caption: "Garzón - Fotografía tomada por el profesor alemán Martín Horts, en su viaje de Bogotá a San Agustin (1934 - 1942)",
+        caption:
+          "Garzón - Fotografía del profesor alemán Martín Horts, en su viaje de Bogotá a San Agustin (1934 - 1942)",
         credits: "Museo Etnológico de Dresde Alemania",
       },
     ],
@@ -186,8 +202,9 @@ export const LUGARES_REFERENCIA: LugarReferencia[] = [
   {
     id: "chiquinquira",
     name: "Chiquinquirá",
-    subtitle: "Santuario de la Virgen y oración",
-    description: "Foco de peregrinación mariana en el altiplano cundiboyacense. Joseph acudía al santuario en busca de guía espiritual y devoción mariana en sus etapas de discernimiento místico.",
+    subtitle: "Santuario de la Virgen",
+    description:
+      "Foco de peregrinación mariana en el altiplano cundiboyacense.",
     imageUrl: "",
     credits: "Archivo Basílica de Chiquinquirá",
     images: [
@@ -203,7 +220,8 @@ export const LUGARES_REFERENCIA: LugarReferencia[] = [
       },
       {
         url: "https://rp9jryczlxa748zk.public.blob.vercel-storage.com/lugares_referencia/7.Our_Lady_of_Chiquinquira.webp",
-        caption: "Alonso de Narvaez - Our Lady of Chiquinquira - 1562 (Lienzo original conservada en la Basílica de Nuestra Señora de Chiquinquirá)",
+        caption:
+          "Alonso de Narvaez - Our Lady of Chiquinquira - 1562 (Lienzo original conservada en la Basílica de Nuestra Señora de Chiquinquirá)",
         credits: "Wikipedia",
       },
     ],
@@ -211,14 +229,15 @@ export const LUGARES_REFERENCIA: LugarReferencia[] = [
   {
     id: "candelaria",
     name: "Desierto de la Candelaria",
-    subtitle: "Eremitorio principal y silencio contemplativo",
-    description: "",
-    imageUrl: "https://rp9jryczlxa748zk.public.blob.vercel-storage.com/lugares_referencia/7.desierto_candelaria.webp",
+    subtitle: "Lugar de retiro",
+    description: "Entorno eremítico.",
+    imageUrl:
+      "https://rp9jryczlxa748zk.public.blob.vercel-storage.com/lugares_referencia/7.desierto_candelaria.webp",
     credits: "Fotografía del entorno eremítico",
     images: [
       {
         url: "https://rp9jryczlxa748zk.public.blob.vercel-storage.com/lugares_referencia/8.desierto_candelaria.webp",
-        caption: "Vista del Desierto de la Candelaria, escenario del retiro de Joseph",
+        caption: "Vista del Desierto de la Candelaria",
         credits: "Archivo Personal | Eduardo Rodríguez A.",
       },
       {
@@ -233,22 +252,26 @@ export const LUGARES_REFERENCIA: LugarReferencia[] = [
     name: "Monasterio de la Candelaria",
     subtitle: "Monasterio de Recoletos de San Agustín",
     description: "Fundado en 1597 por ermitaños agustinos recoletos.",
-    imageUrl: "https://rp9jryczlxa748zk.public.blob.vercel-storage.com/lugares_referencia/8.convento_la_candelaria.webp",
+    imageUrl:
+      "https://rp9jryczlxa748zk.public.blob.vercel-storage.com/lugares_referencia/8.convento_la_candelaria.webp",
     credits: "Monasterio de La Candelaria, Ráquira",
     images: [
       {
         url: "https://rp9jryczlxa748zk.public.blob.vercel-storage.com/lugares_referencia/9.Convento_de_la_candelaria.webp",
-        caption: "Claustro colonial del Monasterio de Nuestra Señora de la Candelaria",
+        caption:
+          "Claustro colonial del Monasterio de Nuestra Señora de la Candelaria",
         credits: "Archivo Personal | Eduardo Rodríguez Ataíde",
       },
       {
         url: "https://rp9jryczlxa748zk.public.blob.vercel-storage.com/lugares_referencia/9.convento_de_la%20_candelaria_2.webp",
-        caption: "Claustro colonial del Monasterio de Nuestra Señora de la Candelaria",
+        caption:
+          "Claustro colonial del Monasterio de Nuestra Señora de la Candelaria",
         credits: "Archivo Personal | Pedro Luis Sanabria Q.",
       },
       {
         url: "https://rp9jryczlxa748zk.public.blob.vercel-storage.com/lugares_referencia/9.convento_de_la_candelaria_4.webp.jpg",
-        caption: "Altar colonial del Monasterio de Nuestra Señora de la Candelaria",
+        caption:
+          "Altar colonial del Monasterio de Nuestra Señora de la Candelaria",
         credits: "Archivo Personal | Pedro Luis Sanabria Q.",
       },
       {
@@ -262,7 +285,7 @@ export const LUGARES_REFERENCIA: LugarReferencia[] = [
     id: "eccehomo",
     name: "Convento del Santo Eccehomo",
     subtitle: "Convento dominico del Valle de la Candelaria",
-    description: "Cercano al retiro de Joseph.",
+    description: "Fundado en 1620 por la Orden de Predicadores (Dominicos).",
     imageUrl: "",
     credits: "Archivo de la Orden de Predicadores",
     images: [
@@ -271,13 +294,19 @@ export const LUGARES_REFERENCIA: LugarReferencia[] = [
         caption: "Convento del Santo Eccehomo",
         credits: "Archivo Personal | Pedro Luis Sanabria Q.",
       },
+      {
+        url: "https://rp9jryczlxa748zk.public.blob.vercel-storage.com/lugares_referencia/10.convento_eccehomo.jpg",
+        caption: "Convento del Santo Eccehomo",
+        credits:
+          "Telón en el Convento del Santo Ecce Homo. Foto: Patricia Enciso P.",
+      },
     ],
   },
   {
     id: "sachica",
     name: "Sáchica",
-    subtitle: "Primera prisión tras la captura",
-    description: "Población boyacense donde fue recluido inicialmente tras la orden de captura dictada en julio de 1676, iniciando el largo periplo carcelario custodiado por la autoridad eclesiástica.",
+    subtitle: "Reclusión inicial",
+    description: "Población en los alrededores del Desierto.",
     imageUrl: "",
     credits: "Archivo Municipal de Sáchica",
     images: [
@@ -289,21 +318,23 @@ export const LUGARES_REFERENCIA: LugarReferencia[] = [
       {
         url: "https://rp9jryczlxa748zk.public.blob.vercel-storage.com/lugares_referencia/11.S%C3%A1chica.01.webp",
         caption: "Panorámica de Sáchica",
-        credits: "El Espectador, Sección turismo | Bohío Travel - 05 de mayo 2026 ",
+        credits:
+          "El Espectador, Sección turismo | Bohío Travel - 05 de mayo 2026 ",
       },
     ],
   },
   {
     id: "santafe",
     name: "Santafé",
-    subtitle: "Reclusión de tránsito en conventos",
-    description: "Capital virreinal donde Joseph fue interrogado antes de su remisión hacia el tribunal del Santo Oficio de la Inquisición en Cartagena de Indias.",
+    subtitle: "Reclusión de tránsito",
+    description: "Capital virreinal.",
     imageUrl: "",
     credits: "Archivo General de la Nación, Colombia",
     images: [
       {
         url: "https://rp9jryczlxa748zk.public.blob.vercel-storage.com/lugares_referencia/12.santafe_catedral_pintura.webp",
-        caption: "Plaza Mayor de Bogotá, 1846 | Acuarela de Edward Mark Walhouse",
+        caption:
+          "Plaza Mayor de Bogotá, 1846 | Acuarela de Edward Mark Walhouse",
         credits: "Colección Banco de la República - Biblioteca virtual",
       },
     ],
@@ -312,13 +343,15 @@ export const LUGARES_REFERENCIA: LugarReferencia[] = [
     id: "cartagena",
     name: "Cartagena de Indias",
     subtitle: "Cárcel secreta y audiencias",
-    description: "Palacio del Tribunal del Santo Oficio de la Inquisición de Cartagena de Indias.",
+    description:
+      "Palacio del Tribunal del Santo Oficio de la Inquisición de Cartagena de Indias.",
     imageUrl: "",
     credits: "Palacio de la Inquisición, Cartagena",
     images: [
       {
         url: "https://rp9jryczlxa748zk.public.blob.vercel-storage.com/lugares_referencia/13.Casa_Inquisicion.webp",
-        caption: "Vista exterior del Palacio de la Inquisición de Cartagena de Indias.",
+        caption:
+          "Vista exterior del Palacio de la Inquisición de Cartagena de Indias.",
         credits: "Mario Roberto Durán Ortiz | Wikimedia",
       },
     ],

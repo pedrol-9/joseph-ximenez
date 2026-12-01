@@ -8,8 +8,16 @@ import { X, ChevronLeft, ChevronRight } from "lucide-react";
 /* ─────────────────────────────────────────────
    TYPES
    ───────────────────────────────────────────── */
-interface Perspective { url: string; label: string; isMain: boolean; sortKey: string; }
-interface ObraGroup { number: number; perspectives: Perspective[]; }
+interface Perspective {
+  url: string;
+  label: string;
+  isMain: boolean;
+  sortKey: string;
+}
+interface ObraGroup {
+  number: number;
+  perspectives: Perspective[];
+}
 interface Artist {
   id: string;
   name: string;
@@ -28,7 +36,8 @@ const artists: Artist[] = [
     name: "Eduardo Rodríguez Ataide",
     role: "Escultor · Ráquira, Boyacá",
     photoFilename: "/obra_eduardo/joseph_ximenez_1.png",
-    technique: "Técnica ancestral de modelado en arcilla roja. Eduardo trabaja con arcillas locales tamizadas, esculpiendo rostros y figuras que evocan la memoria histórica del Desierto de la Candelaria.",
+    technique:
+      "Técnica ancestral de modelado en arcilla roja. Eduardo trabaja con arcillas locales tamizadas, esculpiendo rostros y figuras que evocan la memoria histórica del Desierto de la Candelaria.",
     bio: "Creador visual de las obras que ilustran la historia de Joseph Ximénez. Su arte aporta una dimensión profunda y estética a la narrativa histórica, conectando la tradición alfarera de Ráquira con la preservación de la memoria de Joseph Ximénez.",
   },
 ];
@@ -40,20 +49,49 @@ const eduardoObras: ObraGroup[] = [
   {
     number: 1,
     perspectives: [
-      { url: "/obra_eduardo/joseph_ximenez_4.png", label: "Vista Superior / Detalle", isMain: false, sortKey: "a" },
-      { url: "/obra_eduardo/joseph_ximenez_7.png", label: "Vista Principal", isMain: true, sortKey: "0" },
-      { url: "/obra_eduardo/joseph_ximenez_3.png", label: "Vista Lateral Derecha", isMain: false, sortKey: "c" },
-      { url: "/obra_eduardo/joseph_ximenez_5.png", label: "Vista Perfil / Detalle", isMain: false, sortKey: "d" },
-      { url: "/obra_eduardo/joseph_ximenez_6.png", label: "Vista Frontal", isMain: false, sortKey: "e" },
+      {
+        url: "/obra_eduardo/joseph_ximenez_4.png",
+        label: "Vista Superior / Detalle",
+        isMain: false,
+        sortKey: "a",
+      },
+      {
+        url: "/obra_eduardo/joseph_ximenez_7.png",
+        label: "Vista Principal",
+        isMain: true,
+        sortKey: "0",
+      },
+      {
+        url: "/obra_eduardo/joseph_ximenez_3.png",
+        label: "Vista Lateral Derecha",
+        isMain: false,
+        sortKey: "c",
+      },
+      {
+        url: "/obra_eduardo/joseph_ximenez_5.png",
+        label: "Vista Perfil / Detalle",
+        isMain: false,
+        sortKey: "d",
+      },
+      {
+        url: "/obra_eduardo/joseph_ximenez_6.png",
+        label: "Vista Frontal",
+        isMain: false,
+        sortKey: "e",
+      },
     ],
   },
 ];
 
-const eduardoObraMeta: Record<number, { title: string; date: string; description: string }> = {
+const eduardoObraMeta: Record<
+  number,
+  { title: string; date: string; description: string }
+> = {
   1: {
     title: "Joseph Ximénez, Ermitaño del Desierto",
     date: "2026",
-    description: "Representación tridimensional del místico y mártir Joseph Ximénez. Moldeada en arcilla local de Ráquira con la técnica tradicional de modelado manual, la obra reivindica la memoria del ermitaño que enfrentó a la Inquisición, capturando su mirada contemplativa y su espíritu indomable.",
+    description:
+      "Representación tridimensional del místico y mártir. Moldeada en arcilla local de Ráquira con la técnica tradicional de modelado manual, la obra reivindica la memoria del ermitaño que enfrentó a la Inquisición, capturando su mirada contemplativa y su espíritu indomable.",
   },
 };
 
@@ -62,8 +100,13 @@ const eduardoObraMeta: Record<number, { title: string; date: string; description
    ───────────────────────────────────────────── */
 export function ArtistGallery() {
   const [activeArtist] = useState(0);
-  const [activePerspective, setActivePerspective] = useState<Record<number, number>>({});
-  const [lightbox, setLightbox] = useState<{ obraNumber: number; perspIdx: number } | null>(null);
+  const [activePerspective, setActivePerspective] = useState<
+    Record<number, number>
+  >({});
+  const [lightbox, setLightbox] = useState<{
+    obraNumber: number;
+    perspIdx: number;
+  } | null>(null);
 
   const artist = artists[activeArtist];
   const obras = eduardoObras;
@@ -73,17 +116,22 @@ export function ArtistGallery() {
   const getActiveIdx = (obraNum: number) => activePerspective[obraNum] || 0;
 
   // Lightbox navigation
-  const lightboxObra = lightbox ? obras.find(o => o.number === lightbox.obraNumber) : null;
+  const lightboxObra = lightbox
+    ? obras.find((o) => o.number === lightbox.obraNumber)
+    : null;
 
   const closeLightbox = useCallback(() => setLightbox(null), []);
 
-  const navigateLightbox = useCallback((dir: number) => {
-    if (!lightbox || !lightboxObra) return;
-    const newIdx = lightbox.perspIdx + dir;
-    if (newIdx >= 0 && newIdx < lightboxObra.perspectives.length) {
-      setLightbox({ ...lightbox, perspIdx: newIdx });
-    }
-  }, [lightbox, lightboxObra]);
+  const navigateLightbox = useCallback(
+    (dir: number) => {
+      if (!lightbox || !lightboxObra) return;
+      const newIdx = lightbox.perspIdx + dir;
+      if (newIdx >= 0 && newIdx < lightboxObra.perspectives.length) {
+        setLightbox({ ...lightbox, perspIdx: newIdx });
+      }
+    },
+    [lightbox, lightboxObra],
+  );
 
   // Keyboard navigation for lightbox
   useEffect(() => {
@@ -115,8 +163,7 @@ export function ArtistGallery() {
           className="text-center"
         >
           <h2 className="font-serif text-[clamp(2.5rem,7vw,4.5rem)] leading-tight text-text-primary mb-6">
-            Creación del {" "}
-            <em className="italic text-[#C1533B]">personaje</em>
+            Creación del <em className="italic text-[#C1533B]">personaje</em>
           </h2>
           <div className="w-16 h-[1px] bg-[#C1533B]/40 mx-auto" />
         </motion.div>
@@ -160,9 +207,7 @@ export function ArtistGallery() {
                       <div className="flex-1 h-[1px] bg-border-theme" />
                       <span className="font-mono text-[10px] tracking-widest uppercase text-text-secondary/40">
                         {obra.perspectives.length}{" "}
-                        {obra.perspectives.length === 1
-                          ? "vista"
-                          : "vistas"}
+                        {obra.perspectives.length === 1 ? "vista" : "vistas"}
                       </span>
                     </div>
 
@@ -213,7 +258,7 @@ export function ArtistGallery() {
                               <button
                                 key={p.url}
                                 onClick={() =>
-                                  setActivePerspective(prev => ({
+                                  setActivePerspective((prev) => ({
                                     ...prev,
                                     [obra.number]: pIdx,
                                   }))
@@ -240,7 +285,7 @@ export function ArtistGallery() {
                       {/* Info Panel */}
                       <div className="lg:col-span-5 flex flex-col justify-center lg:sticky lg:top-32">
                         <span className="font-mono text-[10px] md:text-xs tracking-[0.3em] uppercase text-[#C1533B] block mb-3">
-                          {meta.date} · Arcilla Roja 
+                          {meta.date} · Arcilla Roja
                         </span>
                         <span className="font-mono text-[16px] md:text-xs tracking-[0.3em] text-[#C1533B] block mb-3">
                           Dr. Eduardo Rodríguez Ataíde
@@ -280,8 +325,6 @@ export function ArtistGallery() {
         </motion.div>
       </AnimatePresence>
 
-
-
       {/* ═══════════════════════════════════════
           LIGHTBOX
           ═══════════════════════════════════════ */}
@@ -313,7 +356,10 @@ export function ArtistGallery() {
             {/* Navigation */}
             {lightbox.perspIdx > 0 && (
               <button
-                onClick={(e) => { e.stopPropagation(); navigateLightbox(-1); }}
+                onClick={(e) => {
+                  e.stopPropagation();
+                  navigateLightbox(-1);
+                }}
                 className="absolute left-4 md:left-8 z-10 p-3 rounded-full border border-white/10 text-white/50 hover:text-white hover:border-white/30 transition-all bg-black/40"
               >
                 <ChevronLeft size={24} />
@@ -321,7 +367,10 @@ export function ArtistGallery() {
             )}
             {lightbox.perspIdx < lightboxObra.perspectives.length - 1 && (
               <button
-                onClick={(e) => { e.stopPropagation(); navigateLightbox(1); }}
+                onClick={(e) => {
+                  e.stopPropagation();
+                  navigateLightbox(1);
+                }}
                 className="absolute right-4 md:right-8 z-10 p-3 rounded-full border border-white/10 text-white/50 hover:text-white hover:border-white/30 transition-all bg-black/40"
               >
                 <ChevronRight size={24} />
