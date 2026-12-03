@@ -117,7 +117,7 @@ export default function BlogPage() {
               </span>
               <h3 className="font-serif text-4xl mb-6 text-text-primary">Patricia Enciso Patiño</h3>
               <p className="font-light text-text-primary/70 text-base leading-relaxed mb-8">
-                PhD en Historia Social por la Universidad Federal Fluminense y Magíster en Historia. Ha dedicado su vida a investigar archivos coloniales, rescatando del silencio historias perdidas en los márgenes de la Inquisición en América Latina.
+                Ha dedicado su vida a investigar archivos inquisitoriales y comunitarios, rescatando del silencio historias perdidas de Colombia y América Latina.
               </p>
               <div className="flex gap-4 items-center mt-auto">
                 <div className="w-10 h-[1px] bg-terracotta" />
@@ -134,7 +134,7 @@ export default function BlogPage() {
                 Del desierto <br/>a la hoguera
               </h4>
               <p className="font-light text-base text-text-primary/70 mb-10">
-                La obra fundamental de Patricia Enciso Patiño que desentierra los folios inquisitoriales que revelan la verdad sobre Joseph Ximénez.
+                La obra de Patricia Enciso Patiño que desentierra los folios de la Inquisición de Cartagena de Indias que revelan la verdad sobre Joseph Ximénez.
               </p>
               <div className="px-6 py-4 border border-terracotta/30 text-terracotta text-xs font-mono uppercase tracking-widest rounded-sm">
                 Primera Edición (1995)

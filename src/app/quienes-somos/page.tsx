@@ -101,7 +101,7 @@ export default function QuienesSomosPage() {
                 <h2 className="font-serif text-2xl lg:text-3xl text-text-primary mb-2 font-medium tracking-tight text-left">
                   Eduardo Rodríguez Ataíde
                 </h2>
-                <p className="font-mono text-xs lg:text-sm tracking-widest text-terracotta uppercase font-bold leading-relaxed text-left">
+                <p className="font-mono text-xs lg:text-sm text-terracotta font-semibold text-left">
                   Profesor Universitario Magister en Odontología, excatedrático de Antropología Médica y profesor de postgrado de UNICOC
                 </p>
               </div>
@@ -124,12 +124,6 @@ export default function QuienesSomosPage() {
                   Me interesa el revisionismo histórico, rescatar valores culturales de nuestra región, trabajar la arcilla para construir identidad y compartir mis reflexiones a través de la literatura, la pintura y la escultura.
                 </div>
               </div>
-            </div>
-
-            {/* Bottom meta */}
-            <div className="flex justify-between items-center text-[10px] font-mono text-text-secondary/50">
-              <span>RÁQUIRA, BOYACÁ</span>
-              <span>ESTILO TRADICIONAL ANCESTRAL</span>
             </div>
           </motion.div>
 
@@ -161,8 +155,8 @@ export default function QuienesSomosPage() {
                 <h2 className="font-serif text-2xl lg:text-3xl text-text-primary mb-2 font-medium tracking-tight text-right">
                   Dra. Patricia Enciso Patiño
                 </h2>
-                <p className="font-mono text-xs lg:text-sm tracking-widest text-terracotta uppercase font-bold leading-relaxed text-right">
-                  Investigadora y Escritora de &quot;Del Desierto a la Hoguera, 1995&quot;; Escritora del Artículo Conmemorativo.
+                <p className="font-mono text-xs lg:text-sm text-terracotta font-semibold text-right">
+                  PhD en Historia Social de la Universidad Federal Fluminense, Magíster en Historia de la UNAL y Exprofesora Universitaria.
                 </p>
               </div>
 
@@ -175,15 +169,9 @@ export default function QuienesSomosPage() {
 
                 {/* Biography Description (Right aligned text) */}
                 <div className="text-sm lg:text-base font-normal text-text-secondary leading-relaxed select-text text-right flex-1">
-                  Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+                  Me gusta trabajar en historia, memoria y etnografía con diferentes grupos, aprender y crear con ellos en su entorno natural.
                 </div>
               </div>
-            </div>
-
-            {/* Bottom meta */}
-            <div className="flex justify-between items-center text-[10px] font-mono text-text-secondary/50">
-              <span>UNIVERSIDAD FEDERAL FLUMINENSE R,J.</span>
-              <span>PhD EN HISTORIA SOCIAL</span>
             </div>
           </motion.div>
 

@@ -68,7 +68,7 @@ export default function Retiro() {
     {
       title: "Sospechoso de herejía",
       subtitle: "El ojo inquisitorial",
-      text: "Se acercaba a los conventos vecinos para ir a misa, confesarse y comulgar. Cuando sintió que estaba en la vía Unitiva, dejó la confesión. Ya no necesitaba intermediarios. Era UNO con Dios. Esta certeza, nacida de su iluminación, hizo que en la iglesia lo extrañaran, creándose las dudas sobre su santidad.",
+      text: "Se acercaba a los conventos vecinos para ir a misa, confesarse y comulgar. Al sentir que estaba en la vía Unitiva, dejó la confesión. Ya no necesitaba intermediarios. Esta certeza hizo que los frailes lo extrañaran, creándose las dudas sobre su santidad.",
     },
   ];
 

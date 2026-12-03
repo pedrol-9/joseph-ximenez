@@ -59,25 +59,25 @@ export default function Pasado() {
       year: "1632",
       location: "Guaro, Málaga",
       title: "El origen labrador.",
-      text: "Hijo de campesinos, su destino natural era trabajar la tierra. Sin embargo, la crisis de la guerra lo alejaría muy pronto de la quietud del campo.",
+      text: "Hijo de campesinos, su destino natural era trabajar la tierra.",
     },
     {
       year: "1650 - 1660",
       location: "España y Portugal",
       title: "Diez años entre pólvora y guerra.",
-      text: "Se enroló como soldado; luchó con la Armada Real Española en la guerra contra Portugal. Igual que San Ignacio de Loyola, conoció la violencia antes que la paz espiritual.",
+      text: "Se enroló como soldado; luchó con la Armada Real Española en la guerra contra Portugal.",
     },
     {
       year: "1660",
       location: "El Océano / Santa Marta",
       title: "Viaje a las Indias.",
-      text: "Envuelto en un doloroso incidente criminal, tuvo que abandonar su tierra. Cruzó el Atlántico en un galeón rumbo a Las Indias. Ya en Santa Marta, remontó el Río Grande de la Magdalena hasta Honda.",
+      text: "Envuelto en un incidente criminal, tuvo que abandonar su tierra. Cruzó el Atlántico en un galeón rumbo a Las Indias. En Santa Marta, remontó el Río Grande de la Magdalena hasta Honda.",
     },
     {
       year: "1661 - 1664",
       location: "Tolima y Huila",
       title: "Viajes, oficios y matrimonio.",
-      text: "Fue jornalero en Mariquita, ayudante del gobernador en Caguán. Contrajo matrimonio en Timaná. Después de un viaje para vender mercaderías, supo que su esposa le era infiel. El soldado violento que solía ser no apareció. Posteriormente sintió el llamado de Dios.",
+      text: "Fue jornalero en Mariquita, ayudante del gobernador en Caguán y contrajo matrimonio en Timaná.",
     },
   ];
 

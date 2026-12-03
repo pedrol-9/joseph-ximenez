@@ -45,7 +45,7 @@ export const CARDS = [
     title: "Autora de Las Moradas",
     dates: "1515 — 1582",
     location: "Ávila, España",
-    description: "Escritora y Doctora de la Iglesia. Fundó numerosos conventos de Carmelitas Descalzas y promovió una vida de oración y austeridad. Entre sus obras más destacadas están: Libro de la vida, Camino de perfección, Las moradas y Libro de las fundaciones, referentes de la literatura mística española.",
+    description: "Escritora y Doctora de la Iglesia. Fundó numerosos conventos de Carmelitas Descalzas y promovió una vida de oración y austeridad. Entre sus obras más destacadas están: Libro de la Vida, Camino de Perfección, Las Moradas y Libro de las Fundaciones, referentes de la literatura mística española.",
     imageUrl: "https://rp9jryczlxa748zk.public.blob.vercel-storage.com/ermitanios_de_la_historia/Santa_Teresa_de_%C3%81vila.webp",
     badgeColor: "#544b42",
   },
