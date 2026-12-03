@@ -288,14 +288,13 @@ export default function QuienesSomosPage() {
 
             {/* Profile Info */}
             <div className="flex-1">
-              <div className="flex items-center justify-center sm:justify-start gap-3">
-                <h4 className="font-serif text-base md:text-lg font-bold text-text-primary tracking-wide">
+              <div className="flex flex-col items-center sm:items-start gap-1">
+                <span className="font-mono text-xs md:text-sm tracking-wider text-terracotta uppercase font-extrabold leading-snug">
+                  Artista Invitado para crear el Mural de los Ermitaños en la Candelaria
+                </span>
+                <h4 className="font-serif text-base md:text-lg font-bold text-text-primary tracking-wide whitespace-nowrap">
                   Santiago Rodríguez Ruiz
                 </h4>
-                <span className="w-1.5 h-1.5 rounded-full bg-accent-secondary/50 hidden sm:inline-block" />
-                <span className="font-mono text-sm tracking-wider text-text-secondary/80 uppercase hidden sm:inline-block font-extrabold">
-                  Artista Invitado
-                </span>
               </div>
               <p className="text-sm md:text-base text-text-secondary font-normal mt-2 max-w-xs sm:max-w-none leading-relaxed select-text">
                 Heredero de la tradición alfarera de Ráquira. Estudió Derecho que le permite una proyección social y ser líder joven de su municipio. Su obra es moderna sin traicionar sus raíces y está basada en una profunda reflexión y originalidad que le ha permitido traspasar fronteras.
