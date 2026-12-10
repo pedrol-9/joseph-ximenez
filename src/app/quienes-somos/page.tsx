@@ -169,7 +169,7 @@ export default function QuienesSomosPage() {
 
                 {/* Biography Description (Right aligned text) */}
                 <div className="text-sm lg:text-base font-normal text-text-secondary leading-relaxed select-text text-right flex-1">
-                  Me gusta trabajar en historia, memoria y etnografía con diferentes grupos, aprender y crear con ellos en su entorno natural.
+                  Creo en el conocimiento que surje del silencio profundo y de la observación. Me gusta trabajar en historia, memoria y etnografía con diferentes grupos, aprender y crear con ellos en su entorno natural.
                 </div>
               </div>
             </div>
