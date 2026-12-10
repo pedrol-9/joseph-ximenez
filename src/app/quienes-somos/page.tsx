@@ -11,7 +11,6 @@ export default function QuienesSomosPage() {
 
   return (
     <main className="relative min-h-screen font-sans overflow-hidden bg-bg-primary text-text-primary selection:bg-accent selection:text-bg-primary transition-colors duration-500">
-      
       {/* 1. DYNAMIC BACKGROUND BLOB LAYER (SINGLE CENTERED BLUE GLOW) */}
       <div className="absolute inset-0 pointer-events-none overflow-hidden z-0">
         <motion.div
@@ -22,7 +21,8 @@ export default function QuienesSomosPage() {
           transition={{ duration: 0.8, ease: [0.25, 1, 0.5, 1] }}
           className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] md:w-[800px] h-[500px] md:h-[800px] rounded-full blur-[100px] md:blur-[150px]"
           style={{
-            background: "radial-gradient(circle, #4C6873 0%, rgba(76,104,115,0) 70%)",
+            background:
+              "radial-gradient(circle, #4C6873 0%, rgba(76,104,115,0) 70%)",
           }}
         />
       </div>
@@ -31,7 +31,8 @@ export default function QuienesSomosPage() {
       <div
         className="absolute inset-0 opacity-[0.03] pointer-events-none z-0"
         style={{
-          backgroundImage: "radial-gradient(circle, #DDD8CF 1px, transparent 1px)",
+          backgroundImage:
+            "radial-gradient(circle, #DDD8CF 1px, transparent 1px)",
           backgroundSize: "28px 28px",
         }}
       />
@@ -41,10 +42,9 @@ export default function QuienesSomosPage() {
 
       {/* CONTENT AREA */}
       <div className="relative z-10 max-w-7xl mx-auto px-6 pt-12 pb-24 flex flex-col items-center">
-        
         {/* Page Title & Intro */}
         <header className="text-center mb-16 max-w-2xl">
-          <motion.span 
+          <motion.span
             initial={{ opacity: 0, y: 10 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
@@ -52,7 +52,7 @@ export default function QuienesSomosPage() {
           >
             Detrás de la Memoria
           </motion.span>
-          <motion.h1 
+          <motion.h1
             initial={{ opacity: 0, y: 15 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.1 }}
@@ -60,19 +60,20 @@ export default function QuienesSomosPage() {
           >
             ¿Quiénes Somos?
           </motion.h1>
-          <motion.p 
+          <motion.p
             initial={{ opacity: 0, y: 15 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.2 }}
             className="text-base md:text-lg font-normal text-text-secondary mt-4 leading-relaxed"
           >
-            Conoce a las mentes creativas e investigadoras que han hecho posible la recuperación histórica, el homenaje artístico y la preservación del legado del ermitaño Joseph Ximénez.
+            Conoce a las mentes creativas e investigadoras que han hecho posible
+            la recuperación histórica, el homenaje artístico y la preservación
+            del legado del ermitaño Joseph Ximénez.
           </motion.p>
         </header>
 
         {/* DESKTOP SPLIT PANEL (Hidden on Mobile) */}
         <div className="hidden md:block relative w-full min-h-[580px] h-[65vh] mb-12">
-          
           {/* EDUARDO'S PANEL */}
           <motion.div
             onMouseEnter={() => setIsHovered(true)}
@@ -102,7 +103,8 @@ export default function QuienesSomosPage() {
                   Eduardo Rodríguez Ataíde
                 </h2>
                 <p className="font-mono text-xs lg:text-sm text-terracotta font-semibold text-left">
-                  Profesor Universitario Magister en Odontología, excatedrático de Antropología Médica y profesor de postgrado de UNICOC
+                  Profesor Universitario Magister en Odontología, excatedrático
+                  de Antropología Médica y profesor de postgrado de UNICOC
                 </p>
               </div>
 
@@ -121,7 +123,10 @@ export default function QuienesSomosPage() {
 
                 {/* Biography Description */}
                 <div className="text-sm lg:text-base font-normal text-text-secondary leading-relaxed max-w-md select-text text-left">
-                  Me interesa el revisionismo histórico, rescatar valores culturales de nuestra región, trabajar la arcilla para construir identidad y compartir mis reflexiones a través de la literatura, la pintura y la escultura.
+                  Me interesa el revisionismo histórico, rescatar valores
+                  culturales de nuestra región, trabajar la arcilla para
+                  construir identidad y compartir mis reflexiones a través de la
+                  literatura, la pintura y la escultura.
                 </div>
               </div>
             </div>
@@ -156,7 +161,8 @@ export default function QuienesSomosPage() {
                   Dra. Patricia Enciso Patiño
                 </h2>
                 <p className="font-mono text-xs lg:text-sm text-terracotta font-semibold text-right">
-                  PhD en Historia Social de la Universidad Federal Fluminense, Magíster en Historia de la UNAL y Exprofesora Universitaria.
+                  PhD en Historia Social de la Universidad Federal Fluminense,
+                  Magíster en Historia de la UNAL y Exprofesora Universitaria.
                 </p>
               </div>
 
@@ -164,24 +170,27 @@ export default function QuienesSomosPage() {
               <div className="flex flex-col lg:flex-row-reverse gap-8 lg:items-start items-center w-full">
                 {/* Book Cover Image (Empty Placeholder) */}
                 <div className="relative w-36 h-52 shrink-0 shadow-2xl rounded-sm overflow-hidden border border-border-theme/40 bg-bg-card/20 flex items-center justify-center">
-                  <span className="font-mono text-[9px] text-text-secondary/20 uppercase tracking-widest">[ Libro ]</span>
+                  <span className="font-mono text-[9px] text-text-secondary/20 uppercase tracking-widest">
+                    [ Libro ]
+                  </span>
                 </div>
 
                 {/* Biography Description (Right aligned text) */}
                 <div className="text-sm lg:text-base font-normal text-text-secondary leading-relaxed select-text text-right flex-1">
-                  Creo en el conocimiento que surje del silencio profundo y de la observación. Me gusta trabajar en historia, memoria y etnografía con diferentes grupos, aprender y crear con ellos en su entorno natural.
+                  Creo en el conocimiento que surge del silencio profundo y de
+                  la observación. Me gusta trabajar en historia, memoria y
+                  etnografía con diferentes grupos, aprender y crear con ellos
+                  en su entorno natural.
                 </div>
               </div>
             </div>
           </motion.div>
-
         </div>
 
         {/* MOBILE LAYOUT (Stacked, visible on mobile only) */}
         <div className="md:hidden w-full flex flex-col gap-10 mb-12">
-          
           {/* EDUARDO MOBILE */}
-          <motion.div 
+          <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: false, amount: 0.35 }}
@@ -214,16 +223,20 @@ export default function QuienesSomosPage() {
                 Eduardo Rodríguez Ataide
               </h2>
               <p className="font-mono text-xs tracking-wider text-terracotta uppercase mb-4 font-bold leading-relaxed">
-                Escultor de la obra en barro con estilos alfarero-artísticos propios de Ráquira.
+                Escultor de la obra en barro con estilos alfarero-artísticos
+                propios de Ráquira.
               </p>
               <p className="text-sm font-normal text-text-secondary leading-relaxed select-text">
-                Me interesa el revisionismo histórico, rescatar valores culturales de nuestra región, trabajar la arcilla para construir identidad y compartir mis reflexiones a través de la literatura, la pintura y la escultura.
+                Me interesa el revisionismo histórico, rescatar valores
+                culturales de nuestra región, trabajar la arcilla para construir
+                identidad y compartir mis reflexiones a través de la literatura,
+                la pintura y la escultura.
               </p>
             </div>
           </motion.div>
 
           {/* PATRICIA MOBILE */}
-          <motion.div 
+          <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: false, amount: 0.35 }}
@@ -242,7 +255,9 @@ export default function QuienesSomosPage() {
             </div>
 
             <div className="relative w-28 h-40 mx-auto rounded-sm overflow-hidden border border-border-theme/40 bg-bg-card/20 shadow-xl flex items-center justify-center">
-              <span className="font-mono text-[9px] text-text-secondary/20 uppercase tracking-widest">[ Libro ]</span>
+              <span className="font-mono text-[9px] text-text-secondary/20 uppercase tracking-widest">
+                [ Libro ]
+              </span>
             </div>
 
             <div className="text-center">
@@ -250,14 +265,17 @@ export default function QuienesSomosPage() {
                 Dra. Patricia Enciso Patiño
               </h2>
               <p className="font-mono text-xs tracking-wider text-terracotta uppercase mb-4 font-bold leading-relaxed">
-                Investigadora y Escritora de &quot;Del Desierto a la Hoguera, 1995&quot;; Escritora del Artículo Conmemorativo.
+                Investigadora y Escritora de &quot;Del Desierto a la Hoguera,
+                1995&quot;; Escritora del Artículo Conmemorativo.
               </p>
               <p className="text-sm font-normal text-text-secondary leading-relaxed select-text">
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
+                eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
+                enim ad minim veniam, quis nostrud exercitation ullamco laboris
+                nisi ut aliquip ex ea commodo consequat.
               </p>
             </div>
           </motion.div>
-
         </div>
 
         {/* 3. SANTIAGO RODRÍGUEZ RUIZ - SLEEK PREMIUM BADGE */}
@@ -279,10 +297,20 @@ export default function QuienesSomosPage() {
 
             {/* Instagram Circle Icon with pottery-clay accent */}
             <div className="w-12 h-12 rounded-full bg-bg-primary border border-border-theme group-hover:border-accent/30 flex items-center justify-center shrink-0 shadow-lg text-terracotta group-hover:scale-105 transition-transform duration-300">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="group-hover:rotate-6 transition-transform">
-                <rect width="20" height="20" x="2" y="2" rx="5" ry="5"/>
-                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
-                <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/>
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                className="group-hover:rotate-6 transition-transform"
+              >
+                <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
               </svg>
             </div>
 
@@ -290,14 +318,19 @@ export default function QuienesSomosPage() {
             <div className="flex-1">
               <div className="flex flex-col items-center sm:items-start gap-1">
                 <span className="font-mono text-xs md:text-sm tracking-wider text-terracotta uppercase font-extrabold leading-snug">
-                  Artista Invitado para crear el Mural de los Ermitaños en la Candelaria
+                  Artista Invitado para crear el Mural de los Ermitaños en la
+                  Candelaria
                 </span>
                 <h4 className="font-serif text-base md:text-lg font-bold text-text-primary tracking-wide whitespace-nowrap">
                   Santiago Rodríguez Ruiz
                 </h4>
               </div>
               <p className="text-sm md:text-base text-text-secondary font-normal mt-2 max-w-xs sm:max-w-none leading-relaxed select-text">
-                Heredero de la tradición alfarera de Ráquira. Estudió Derecho que le permite una proyección social y ser líder joven de su municipio. Su obra es moderna sin traicionar sus raíces y está basada en una profunda reflexión y originalidad que le ha permitido traspasar fronteras.
+                Heredero de la tradición alfarera de Ráquira. Estudió Derecho
+                que le permite una proyección social y ser líder joven de su
+                municipio. Su obra es moderna sin traicionar sus raíces y está
+                basada en una profunda reflexión y originalidad que le ha
+                permitido traspasar fronteras.
               </p>
               <div className="flex items-center justify-center sm:justify-start gap-2 mt-2">
                 <span className="font-mono text-xs md:text-sm text-accent font-bold">
@@ -311,11 +344,13 @@ export default function QuienesSomosPage() {
 
             {/* Redirect arrow */}
             <div className="w-8 h-8 rounded-full bg-bg-primary/50 group-hover:bg-accent/15 flex items-center justify-center text-text-secondary group-hover:text-accent shrink-0 border border-border-theme/40 group-hover:border-accent/25 transition-all duration-300">
-              <ArrowUpRight size={15} className="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
+              <ArrowUpRight
+                size={15}
+                className="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"
+              />
             </div>
           </a>
         </motion.div>
-
       </div>
     </main>
   );

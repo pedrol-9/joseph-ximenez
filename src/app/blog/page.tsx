@@ -8,7 +8,11 @@ import { blogArticles } from "@/data/blogData";
 
 const fadeUp: Variants = {
   hidden: { opacity: 0, y: 30 },
-  visible: { opacity: 1, y: 0, transition: { duration: 0.8, ease: "easeOut" as const } }
+  visible: {
+    opacity: 1,
+    y: 0,
+    transition: { duration: 0.8, ease: "easeOut" as const },
+  },
 };
 
 const articleImages: Record<string, string> = {};
@@ -40,11 +44,13 @@ export default function BlogPage() {
                       {featuredArticle.date} · {featuredArticle.readTime}
                     </span>
                   </div>
-                  
+
                   <h2 className="font-serif text-[clamp(1.6rem,4.2vw,2.5rem)] md:text-[clamp(2rem,4.8vw,3rem)] leading-[1.2] text-text-primary font-medium tracking-tight text-center">
                     {featuredArticle.title.includes(":") ? (
                       <>
-                        <span className="block">{featuredArticle.title.split(":")[0]}:</span>
+                        <span className="block">
+                          {featuredArticle.title.split(":")[0]}:
+                        </span>
                         <span className="block italic text-terracotta mt-2 text-[clamp(1.3rem,3.5vw,2rem)] md:text-[clamp(1.6rem,4vw,2.4rem)]">
                           {featuredArticle.title.split(":")[1].trim()}
                         </span>
@@ -53,7 +59,7 @@ export default function BlogPage() {
                       featuredArticle.title
                     )}
                   </h2>
-                  
+
                   <div className="w-12 h-px bg-terracotta/30 mx-auto mt-8" />
                 </header>
 
@@ -66,7 +72,7 @@ export default function BlogPage() {
                   )}
 
                   {featuredArticle.blocks
-                    .filter(b => b.type === "paragraph")
+                    .filter((b) => b.type === "paragraph")
                     .slice(0, 1)
                     .map((block, idx) => {
                       if (block.type !== "paragraph") return null;
@@ -93,21 +99,23 @@ export default function BlogPage() {
             )}
           </motion.div>
         </AnimatePresence>
-
       </div>
 
       {/* AUTHOR & BOOK PROMO SECTION - PREMIUM EDITORIAL DESIGN */}
       <section className="px-6 py-24 relative z-10">
         <div className="max-w-6xl mx-auto">
           {/* Tarjeta flotante estilo revista */}
-          <motion.div 
-            initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeUp}
+          <motion.div
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true }}
+            variants={fadeUp}
             className="bg-bg-card border border-border-theme rounded-sm shadow-2xl relative overflow-hidden flex flex-col md:flex-row"
           >
             {/* Decoración de la tarjeta */}
             <div className="absolute top-0 left-0 w-full h-1 bg-linear-to-r from-terracotta to-terracotta/80" />
             <div className="absolute -right-24 -top-24 text-text-primary/5 rotate-12 pointer-events-none">
-               <Quote size={240} />
+              <Quote size={240} />
             </div>
 
             {/* Mitad Autora */}
@@ -115,13 +123,19 @@ export default function BlogPage() {
               <span className="font-sans text-[10px] text-terracotta font-bold tracking-[0.3em] uppercase block mb-6 flex items-center gap-2">
                 <span className="w-4 h-[1px] bg-terracotta" /> Sobre la Autora
               </span>
-              <h3 className="font-serif text-4xl mb-6 text-text-primary">Patricia Enciso Patiño</h3>
+              <h3 className="font-serif text-4xl mb-6 text-text-primary">
+                Patricia Enciso Patiño
+              </h3>
               <p className="font-light text-text-primary/70 text-base leading-relaxed mb-8">
-                Ha dedicado su vida a investigar archivos inquisitoriales y comunitarios, rescatando del silencio historias perdidas de Colombia y América Latina.
+                Ha dedicado su vida a investigar archivos inquisitoriales y
+                comunitarios, rescatando del silencio historias perdidas de
+                Colombia y América Latina.
               </p>
               <div className="flex gap-4 items-center mt-auto">
                 <div className="w-10 h-[1px] bg-terracotta" />
-                <span className="font-mono text-xs text-text-primary/40 uppercase tracking-widest">Investigadora del caso</span>
+                <span className="font-mono text-xs text-text-primary/40 uppercase tracking-widest">
+                  Investigadora del caso
+                </span>
               </div>
             </div>
 
@@ -131,10 +145,12 @@ export default function BlogPage() {
                 <BookOpen className="text-terracotta" size={32} />
               </div>
               <h4 className="font-serif text-3xl md:text-4xl mb-6 text-text-primary leading-tight">
-                Del desierto <br/>a la hoguera
+                Del desierto <br />a la hoguera
               </h4>
               <p className="font-light text-base text-text-primary/70 mb-10">
-                La obra de Patricia Enciso Patiño que desentierra los folios de la Inquisición de Cartagena de Indias que revelan la verdad sobre Joseph Ximénez.
+                La obra de Patricia Enciso Patiño desentierra los folios de la
+                Inquisición de Cartagena de Indias que revelan la verdad sobre
+                Joseph Ximénez.
               </p>
               <div className="px-6 py-4 border border-terracotta/30 text-terracotta text-xs font-mono uppercase tracking-widest rounded-sm">
                 Primera Edición (1995)
@@ -147,12 +163,20 @@ export default function BlogPage() {
       {/* EXACT USER WAVE */}
       {/* EXACT USER WAVE - NO CROP, RESPONSIVE HEIGHT */}
       <div className="w-full overflow-hidden leading-[0] bg-bg-primary relative -mb-[2px] z-10">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320" preserveAspectRatio="none" className="block w-full h-[100px] md:h-[200px] lg:h-[320px]">
-          <path fill="#050505" fillOpacity="1" d="M0,96L48,96C96,96,192,96,288,112C384,128,480,160,576,160C672,160,768,128,864,128C960,128,1056,160,1152,160C1248,160,1344,128,1392,112L1440,96L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path>
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 1440 320"
+          preserveAspectRatio="none"
+          className="block w-full h-[100px] md:h-[200px] lg:h-[320px]"
+        >
+          <path
+            fill="#050505"
+            fillOpacity="1"
+            d="M0,96L48,96C96,96,192,96,288,112C384,128,480,160,576,160C672,160,768,128,864,128C960,128,1056,160,1152,160C1248,160,1344,128,1392,112L1440,96L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"
+          ></path>
         </svg>
         <div className="w-full h-[5px] bg-[#050505] -mt-[1px]" />
       </div>
-
     </div>
   );
 }
